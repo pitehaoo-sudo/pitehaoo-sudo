@@ -1,4 +1,4 @@
-# Hi, I'm pitehaoo-sudo
+# Hi, I'm pitehao
 
 Independent developer focused on **multi-agent coding workflows**, **backend systems**, and **developer automation tools**.
 
